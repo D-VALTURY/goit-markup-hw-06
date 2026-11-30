@@ -17,7 +17,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./css/main.css" />
-    <title>goit-markup-hw-05</title>
+    <title>goit-markup-hw-06</title>
   </head>
   <body>
     <header id="header">
@@ -40,6 +40,17 @@
             </li>
           </ul>
         </address>
+        <button
+          type="button"
+          class="burger-btn"
+          aria-label="Open mobile menu"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+        >
+          <svg class="burger-icon" width="24" height="24">
+            <use href="./images/icons.svg#burger"></use>
+          </svg>
+        </button>
       </div>
     </header>
     <main>
@@ -109,7 +120,12 @@
           <h2 class="team-title">Our Team</h2>
           <ul class="team-list">
             <li class="team-item">
-              <img src="./images/team-1.jpg" alt="Mark Guerrero" width="264" />
+              <img
+                src="./images/team-1.jpg"
+                srcset="./images/team-1.jpg 1x, ./images/team-1@2x.jpg 2x"
+                alt="Mark Guerrero"
+                width="264"
+              />
               <div class="team-card-content">
                 <h3 class="team-subtitle">Mark Guerrero</h3>
                 <p class="team-text">Product Designer</p>
@@ -146,7 +162,12 @@
               </div>
             </li>
             <li class="team-item">
-              <img src="./images/team-2.jpg" alt="Tom Ford" width="264" />
+              <img
+                src="./images/team-2.jpg"
+                srcset="./images/team-2.jpg 1x, ./images/team-2@2x.jpg 2x"
+                alt="Tom Ford"
+                width="264"
+              />
               <div class="team-card-content">
                 <h3 class="team-subtitle">Tom Ford</h3>
                 <p class="team-text">Frontend Developer</p>
@@ -183,7 +204,12 @@
               </div>
             </li>
             <li class="team-item">
-              <img src="./images/team-3.jpg" alt="Camila Garcia" width="264" />
+              <img
+                src="./images/team-3.jpg"
+                srcset="./images/team-3.jpg 1x, ./images/team-3@2x.jpg 2x"
+                alt="Camila Garcia"
+                width="264"
+              />
               <div class="team-card-content">
                 <h3 class="team-subtitle">Camila Garcia</h3>
                 <p class="team-text">Marketing</p>
@@ -220,7 +246,12 @@
               </div>
             </li>
             <li class="team-item">
-              <img src="./images/team-4.jpg" alt="Daniel Wilson" width="264" />
+              <img
+                src="./images/team-4.jpg"
+                srcset="./images/team-4.jpg 1x, ./images/team-4@2x.jpg 2x"
+                alt="Daniel Wilson"
+                width="264"
+              />
               <div class="team-card-content">
                 <h3 class="team-subtitle">Daniel Wilson</h3>
                 <p class="team-text">UI Designer</p>
@@ -267,6 +298,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-1.jpg"
+                  srcset="
+                    ./images/portfolio-1.jpg    1x,
+                    ./images/portfolio-1@2x.jpg 2x
+                  "
                   alt="Banking App"
                   width="360"
                   class="portfolio-image"
@@ -286,6 +321,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-2.jpg"
+                  srcset="
+                    ./images/portfolio-2.jpg    1x,
+                    ./images/portfolio-2@2x.jpg 2x
+                  "
                   alt="Cashless Payment"
                   width="360"
                   class="portfolio-image"
@@ -305,6 +344,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-3.jpg"
+                  srcset="
+                    ./images/portfolio-3.jpg    1x,
+                    ./images/portfolio-3@2x.jpg 2x
+                  "
                   alt="Meditation App"
                   width="360"
                   class="portfolio-image"
@@ -324,6 +367,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-4.jpg"
+                  srcset="
+                    ./images/portfolio-4.jpg    1x,
+                    ./images/portfolio-4@2x.jpg 2x
+                  "
                   alt="Taxi Service"
                   width="360"
                   class="portfolio-image"
@@ -343,6 +390,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-5.jpg"
+                  srcset="
+                    ./images/portfolio-5.jpg    1x,
+                    ./images/portfolio-5@2x.jpg 2x
+                  "
                   alt="Screen Illustrations"
                   width="360"
                   class="portfolio-image"
@@ -362,6 +413,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-6.jpg"
+                  srcset="
+                    ./images/portfolio-6.jpg    1x,
+                    ./images/portfolio-6@2x.jpg 2x
+                  "
                   alt="Online Courses"
                   width="360"
                   class="portfolio-image"
@@ -443,6 +498,75 @@
       </div>
     </footer>
 
+    <div id="mobile-menu" class="mobile-menu">
+      <button
+        type="button"
+        class="mobile-menu-close-btn"
+        aria-label="Close mobile menu"
+      >
+        <svg class="mobile-menu-close-icon" width="8" height="8">
+          <use href="./images/icons.svg#close"></use>
+        </svg>
+      </button>
+      <nav class="mobile-menu-nav">
+        <ul class="mobile-menu-list">
+          <li>
+            <a href="#features" class="mobile-menu-link active">Features</a>
+          </li>
+          <li><a href="#team" class="mobile-menu-link">Team</a></li>
+          <li><a href="#portfolio" class="mobile-menu-link">Portfolio</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu-bottom">
+        <address class="mobile-menu-adress">
+          <ul class="mobile-menu-adress-list">
+            <li>
+              <a href="tel:+110001111111" class="mobile-menu-adress-link phone"
+                >+11 (000) 111-11-11</a
+              >
+            </li>
+            <li>
+              <a
+                href="mailto:info@devstudio.com"
+                class="mobile-menu-adress-link"
+                >info@devstudio.com</a
+              >
+            </li>
+          </ul>
+        </address>
+        <ul class="mobile-menu-social">
+          <li>
+            <a href="#" class="social-icons" aria-label="Instagram">
+              <svg width="24" height="24">
+                <use href="./images/icons.svg#instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-icons" aria-label="Twitter">
+              <svg width="24" height="24">
+                <use href="./images/icons.svg#twitter"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-icons" aria-label="Facebook">
+              <svg width="24" height="24">
+                <use href="./images/icons.svg#facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-icons" aria-label="Linkedin">
+              <svg width="24" height="24">
+                <use href="./images/icons.svg#linkedin"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
     <div class="backdrop" id="modal">
       <div class="modal">
         <button type="button" class="modal-close-btn">
@@ -517,10 +641,9 @@
                   <use href="./images/icons.svg#check-mark"></use>
                 </svg>
               </span>
-              I accept the terms and conditions of the&nbsp;<a
-                href="#"
-                class="privacy-link"
-                >Privacy Policy</a
+              <span class="modal-checkbox-text"
+                >I accept the terms and conditions of the
+                <a href="#" class="privacy-link">Privacy Policy</a></span
               >
             </label>
           </div>

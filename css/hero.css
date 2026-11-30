@@ -5,24 +5,24 @@
       rgba(46, 47, 66, 0.7) 0%,
       rgba(46, 47, 66, 0.7) 100%
     ),
-    url(../images/hero-bg.jpg);
+    image-set(
+      url('../images/hero-mobile.jpg') 1x,
+      url('../images/hero-mobile@2x.jpg') 2x
+    );
+  background-color: #2e2f42;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
   max-width: 1440px;
   text-align: center;
-  padding-top: 188px;
-  padding-bottom: 188px;
+  padding-top: 72px;
+  padding-bottom: 72px;
   margin: 0 auto;
 }
 
 .hero-container h1 {
-  font-size: 56px;
-  line-height: 1.07;
-  letter-spacing: 0.02em;
-  color: #ffffff;
-  max-width: 496px;
-  margin: 0 auto 48px auto;
+  max-width: 216px;
+  margin: 0 auto 72px auto;
 }
 
 .hero-container button {
@@ -46,5 +46,47 @@
 .hero-container button:hover,
 .hero-container button:focus {
   background-color: #404bbf;
-  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+}
+
+@media (min-width: 768px) {
+  .hero-section {
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(46, 47, 66, 0.7) 0%,
+        rgba(46, 47, 66, 0.7) 100%
+      ),
+      image-set(
+        url('../images/hero-tablet.jpg') 1x,
+        url('../images/hero-tablet@2x.jpg') 2x
+      );
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+
+  .hero-container h1 {
+    max-width: 496px;
+    margin-bottom: 36px;
+  }
+}
+
+@media (min-width: 1158px) {
+  .hero-section {
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(46, 47, 66, 0.7) 0%,
+        rgba(46, 47, 66, 0.7) 100%
+      ),
+      image-set(
+        url('../images/hero-desktop.jpg') 1x,
+        url('../images/hero-desktop@2x.jpg') 2x
+      );
+    padding-top: 188px;
+    padding-bottom: 188px;
+  }
+
+  .hero-container h1 {
+    margin-bottom: 48px;
+  }
 }
